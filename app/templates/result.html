@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Results</title>
+</head>
+<body>
+
+    <h2>Recommended Alternatives</h2>
+
+    {% if message %}
+        <p>{{ message }}</p>
+    {% else %}
+
+    <table border="1">
+        <tr>
+            <th>Brand</th>
+            <th>Manufacturer</th>
+            <th>Price (₹)</th>
+            <th>Savings (₹)</th>
+            <th>Savings (%)</th>
+        </tr>
+
+        {% for item in results %}
+        <tr>
+            <td>{{ item.brand_name }}</td>
+            <td>{{ item.manufacturer }}</td>
+            <td>{{ item.price_inr }}</td>
+            <td>{{ item.savings_inr }}</td>
+            <td>{{ item.savings_percent }}</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+
+    {% endif %}
+
+    <br>
+    <a href="/">Go Back</a>
+
+</body>
+</html>
