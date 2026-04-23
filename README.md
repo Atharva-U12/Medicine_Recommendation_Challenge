@@ -137,7 +137,8 @@ pip install -r requirements.txt
 
 - Atharva Uttekar  - 1132231120 
 - Atharva Lokhande - 1132231225
-- Shruti Mane      - 1132231335
+- Shruti Mane      - 1132231335 leaderboard 
+-- Atharva Uttekar - 1132231120 MVP Version development and testing 
 
 ---
 
@@ -161,7 +162,7 @@ It does not provide medical advice. Always consult a healthcare professional.
 
 Inspired by real-world AI competitions and healthcare problem statements.
 
----
+--shruti
 
 📬 Contact
 
@@ -170,3 +171,5 @@ Feel free to raise issues or contribute to improve the project.
 ---
 
 🔥 Empowering healthcare with AI.
+
+   
